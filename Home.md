@@ -9,9 +9,9 @@ This program was coded in node.js environment.
 
 4.Link localhost:8080 by any broswers.
 
-![picture](https://imgur.com/a/JOYBPuP)
-
 5.Put any URL into input box. The shorter URL will be generated as below.
+
+<img width="268" alt="screen shot 2019-02-07 at 9 00 25 am" src="https://user-images.githubusercontent.com/14944344/52431353-e4104300-2abc-11e9-90cb-1190fb015df6.png">
 
 6.Put shorted URL into broswer. This shorted URL will lead to the orignal page.
 
